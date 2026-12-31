@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Issam Hifdi</title>
+<meta name="claude:search" content="Portfolio personnel d'un étudiant en automatisation, en français. On y lit sa présentation et son parcours, on ouvre ou télécharge son CV, on voit un projet de bateau autonome en photos et on parcourt une analyse comparative de TFE en diapositives. Portrait sur fond taupe, sections bleu nuit et jaune.">
+<meta name="description" content="Portfolio d'Issam Hifdi, étudiant en automatisation à l'EPHEC : parcours, CV, projet de bateau autonome et analyse comparative de TFE.">
+<style>
+@font-face{font-family:SG;src:url(fichiers/police.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:light;--nuit:#0b1f42;--taupe:#c1bbaf;--blanc:#fff;--encre:#14233d;--gris:#46546c;--jaune:#f5b800}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blanc);color:var(--encre);font:17px/1.55 SG,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,88px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,ol,figure{margin:0}ul,ol{padding:0;list-style:none}img{max-width:100%;height:auto;display:block}
+h2{font-size:clamp(32px,4.6vw,48px);line-height:1.05;letter-spacing:-.025em;font-weight:800;color:var(--nuit);margin-bottom:28px;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;color:var(--nuit)}p{max-width:66ch}p+p{margin-top:12px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--nuit);background:var(--nuit);color:#fff}
+.b:hover{background:#1b3669}.b.c{background:none;color:var(--nuit)}.b.c:hover{background:rgba(11,31,66,.1)}
+.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+:focus-visible{outline:3px solid #2f7bff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--nuit);color:#fff}
+nav .in{display:flex;gap:4px;align-items:center;overflow-x:auto;padding:6px 18px;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:10px 12px;border-radius:6px}nav a:hover{background:#1b3669}
+nav a:first-child{font-weight:800;margin-right:auto;padding-left:0}
+.hero{background:var(--taupe);padding:0 max(5vw,18px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:end}
+.hero .t{padding:56px 0 64px;align-self:center}
+h1{font-size:clamp(46px,8vw,92px);line-height:.95;letter-spacing:-.045em;font-weight:800;color:var(--nuit)}
+.hero p{font-size:clamp(18px,2vw,21px);margin-top:22px;max-width:36ch}
+.hero img{width:100%;max-width:560px;justify-self:end}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding:36px 0 0}.hero img{justify-self:center;width:min(100%,380px)}}
+</style>
+<nav aria-label="Sections"><div class="in"><a href="#accueil">Issam Hifdi</a><a href="#moi">À propos</a><a href="#cv">CV</a><a href="#projet">Projet</a><a href="#analyse">Analyse</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="accueil"><div class="in">
+ <div class="t"><h1>Issam Hifdi</h1>
+ <p>Étudiant en automatisation à l'EPHEC, à Bruxelles. Rigoureux et concret, j'apprends à câbler, à programmer et à faire fonctionner des machines.</p>
+ <div class="bs"><a class="b" href="https://3issm.github.io/Issam-Hifdi/" target="_blank" rel="noopener">Ouvrir mon CV interactif</a><a class="b c" href="#analyse">Voir mon analyse</a></div></div>
+ <img src="images/issam.jpg" width="560" height="560" alt="Portrait d'Issam Hifdi">
+</div></header>
+
+<style>
+.deux{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px 72px}
+.frise li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:2px solid var(--nuit)}
+.frise b{font-size:16px;color:var(--gris)}.frise p{font-size:16px;margin-top:4px;color:var(--gris)}
+.faits{margin-top:28px;display:grid;gap:18px}.faits h3{margin-bottom:4px}
+.lg li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 16px;padding:5px 0}.lg span{color:var(--gris)}
+@media(max-width:820px){.deux{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.frise li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="moi"><div class="in"><h2>À propos de moi</h2><div class="deux">
+ <div><p>J'habite à Anderlecht. Après une première année en sciences de l'ingénieur industriel à l'ISIB, je suis maintenant en bachelier en automatisation à l'EPHEC, au campus Galileo.</p>
+ <p>Mes cours vont de la programmation Python à la logique numérique, en passant par l'électricité, l'électropneumatique et la mécanique. À côté des études, j'ai travaillé en magasin et comme surveillant dans mon ancienne école.</p>
+ <div class="faits">
+  <div><h3>Technique</h3><p>Python, logique numérique, schémas électropneumatiques, Excel et Word</p></div>
+  <div><h3>Dans le travail</h3><p>Rigueur, esprit d'équipe, autonomie, sens du service</p></div>
+  <div><h3>Langues</h3><ul class="lg"><li>Français <span>Langue maternelle</span></li><li>Néerlandais <span>Niveau B1</span></li><li>Anglais <span>Niveau technique et scolaire</span></li><li>Italien <span>Notions</span></li></ul></div>
+  <div><h3>Pratique</h3><p>Permis B et voiture. Disponible le week-end, souvent flexible en semaine pour un job étudiant.</p></div></div></div>
+ <ol class="frise">
+  <li><b>Depuis 2026</b><div><h3>Bachelier en automatisation</h3><p>EPHEC, Bruxelles</p></div></li>
+  <li><b>2025-2026</b><div><h3>Ingénieur industriel, 1re année</h3><p>ISIB, Bruxelles. Crédits validés qui donnent des dispenses en automatisation.</p></div></li>
+  <li><b>2025</b><div><h3>Surveillant</h3><p>Athénée Joseph Bracops, Anderlecht</p></div></li>
+  <li><b>2024-2025</b><div><h3>Réassort, job étudiant</h3><p>Action. Mise en rayon, gestion des stocks et aide aux clients.</p></div></li>
+  <li><b>2019-2025</b><div><h3>CESS, sciences générales</h3><p>Athénée Joseph Bracops</p></div></li></ol>
+</div></div></section>
+
+<style>
+#cv{background:var(--taupe)}#cv .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:40px 72px;align-items:center}
+#cv img{width:100%;box-shadow:0 14px 34px rgba(11,31,66,.32)}#cv h2{margin-bottom:18px}
+@media(max-width:760px){#cv .in{grid-template-columns:minmax(0,1fr)}#cv img{max-width:360px;margin:auto}}
+</style>
+<section class="band" id="cv"><div class="in">
+ <div><h2>Mon CV, en deux versions</h2><p>La version interactive s'ouvre dans le navigateur, sur téléphone comme sur ordinateur, en français, en néerlandais ou en anglais. La version PDF tient sur une page A4 : elle est faite pour être imprimée ou envoyée par mail.</p>
+ <div class="bs"><a class="b" href="https://3issm.github.io/Issam-Hifdi/" target="_blank" rel="noopener">Ouvrir le CV interactif</a><a class="b c" href="fichiers/CV-Issam-Hifdi.pdf" download>Télécharger le PDF</a></div></div>
+ <img src="images/cv-apercu.jpg" width="909" height="1286" alt="Aperçu du CV d'Issam Hifdi en une page" loading="lazy">
+</div></section>
+
+<style>
+.ph{display:grid;grid-template-columns:1.78fr 1fr .74fr;gap:12px;margin-top:32px}.ph img{width:100%;height:clamp(240px,34vw,430px);object-fit:cover}
+.ph figcaption{font-size:15px;color:var(--gris);margin-top:8px}
+@media(max-width:640px){.ph{grid-template-columns:1fr 1fr}.ph figure:first-child{grid-column:1/-1}}
+</style>
+<section class="band" id="projet"><div class="in"><h2>Un bateau autonome, construit en équipe</h2>
+ <p>Pendant mon année à l'ISIB, le Projet Smart consistait à concevoir un bateau capable de naviguer seul. En équipe, nous sommes passés par toutes les étapes : développement technique, câblage, programmation, puis essais du prototype.</p>
+ <div class="ph"><figure><img src="images/bateau-cote.jpg" alt="Coque en bois du bateau vue de côté, avec capteur et câblage visibles" loading="lazy"><figcaption>Vue de côté, coque et électronique</figcaption></figure>
+ <figure><img src="images/bateau-avant.jpg" alt="Prototype du bateau vu de face sur l'établi" loading="lazy"><figcaption>Vue de face sur l'établi</figcaption></figure>
+ <figure><img src="images/bateau-arriere.jpg" alt="Arrière du bateau avec sa courroie de transmission" loading="lazy"><figcaption>La transmission à l'arrière</figcaption></figure></div>
+</div></section>
+
+<style>
+#analyse{background:var(--nuit);color:#fff}#analyse h2,#analyse h3{color:#fff}
+#analyse .b{background:#fff;color:var(--nuit);border-color:#fff}#analyse .b:hover{background:#dfe7f5}
+.dia{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:34px;gap:16px;scrollbar-color:#6f82a8 transparent}
+.dia li{flex:0 0 min(100%,980px);scroll-snap-align:start}.dia img{width:100%}
+.cmd{display:flex;gap:12px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.cmd button{font:700 16px SG,Arial,sans-serif;min-height:46px;padding:0 18px;border-radius:8px;border:2px solid #fff;background:none;color:#fff;cursor:pointer}.cmd button:hover{background:#1b3669}.cmd button:disabled{opacity:.4;cursor:default}
+.cmd .b{margin-left:auto}
+.trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:44px}.trois p{margin-top:8px;font-size:16px;color:#d5deef}
+@media(max-width:760px){.trois{grid-template-columns:minmax(0,1fr);gap:22px}.cmd .b{margin:0;width:100%}}
+</style>
+<section class="band" id="analyse"><div class="in"><h2>Analyse comparative : comment présenter un TFE ?</h2>
+ <p>Pour le cours de bureautique, j'ai comparé les travaux de fin d'études de deux anciens étudiants, Guillaume et Rodolfo. Même école, même année, deux projets en entreprise, mais deux façons différentes de les raconter.</p>
+ <ul class="dia" id="dia" tabindex="0" aria-label="Diapositives de l'analyse"></ul>
+ <div class="cmd"><button type="button" id="p">Précédente</button><button type="button" id="s">Suivante</button><span id="no" aria-live="polite">1 sur 11</span><a class="b" href="fichiers/Analyse-comparative-TFE-Issam-Hifdi.pptx" download>Télécharger le PowerPoint</a></div>
+ <div class="trois"><div><h3>Le rapport</h3><p>Il permet de tout vérifier. Mais une table des matières en erreur ou une note de brouillon oubliée se remarque tout de suite.</p></div>
+ <div><h3>La vidéo</h3><p>Une machine filmée de près se comprend vite. Une longue suite de diapositives fait perdre cet avantage.</p></div>
+ <div><h3>Le site web</h3><p>Il donne l'essentiel en premier et range les annexes. C'est ce que j'essaie de faire ici.</p></div></div>
+</div></section>
+
+<style>
+#aime{background:var(--jaune)}#aime .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 64px}#aime p{color:var(--nuit);font-size:19px}
+footer{background:var(--blanc)}footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 64px;align-items:start}
+footer a.g{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;font-size:clamp(20px,3vw,30px);font-weight:700;color:var(--nuit);padding:6px 0}
+@media(max-width:760px){#aime .in,footer .in{grid-template-columns:minmax(0,1fr)}h2{margin-bottom:12px}}
+</style>
+<section class="band" id="aime"><div class="in"><h2>Pourquoi j'ai aimé ce travail</h2>
+ <div><p>J'ai surtout aimé travailler sur le CV. De ma vie, je n'avais jamais pensé faire un CV interactif, et c'était vraiment bien.</p>
+ <p>J'ai aussi aimé lire des TFE comme un lecteur, et plus seulement comme un étudiant. On voit vite ce qui aide à comprendre, et ce qui fait décrocher.</p>
+ <p>Les vidéos m'ont marqué : un gros plan sur une machine en dit parfois plus qu'une page de texte. Pour quelqu'un qui aime le concret comme moi, c'est une bonne leçon.</p>
+ <p>Et ce travail me sert déjà : j'ai un CV à envoyer, un site à moi et cinq réflexes à appliquer le jour où je ferai mon propre TFE.</p></div>
+</div></section>
+<footer class="band" id="contact"><div class="in"><h2>Me contacter</h2>
+ <div><a class="g" href="mailto:issamhfd07@gmail.com">issamhfd07@gmail.com</a><a class="g" href="tel:+32467789223">+32 467 78 92 23</a><a class="g" href="https://github.com/3issm" target="_blank" rel="noopener">github.com/3issm</a><p>Anderlecht, Bruxelles</p></div>
+</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// Diapositives
+const T=["Titre : rapport, vidéo, site web, comment faire comprendre un projet technique ?","Deux bons projets, mais la clarté se joue sur les détails","Deux étudiants, deux projets menés en entreprise","Rapport de Guillaume : facile à suivre, finition à revoir","Rapport de Rodolfo : très structuré, mais relu trop vite","Guillaume illustre surtout avec ses propres images","Guillaume montre sa machine, Rodolfo ses diapositives","Ce que chaque vidéo réussit, et ce qui la freine","Le site web pourrait combler ce qui manque aux deux TFE","Aucun support ne suffit à lui seul","Pour mon TFE, je retiens cinq réflexes"];
+const d=$('dia');d.innerHTML=T.map((t,i)=>`<li><img src="slides/s-${String(i+1).padStart(2,'0')}.jpg" width="1280" height="720" alt="${t}"></li>`).join('');
+let n=0;const L=[...d.children];
+const maj=()=>{$('no').textContent=(n+1)+' sur '+L.length;$('p').disabled=!n;$('s').disabled=n==L.length-1};
+const va=k=>{n=Math.max(0,Math.min(L.length-1,k));d.scrollTo({left:L[n].offsetLeft-L[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});maj()};
+let h;d.addEventListener('scroll',()=>{clearTimeout(h);h=setTimeout(()=>{const x=d.scrollLeft;if(x+d.clientWidth>=d.scrollWidth-4)n=L.length-1;else n=L.reduce((b,l,i)=>Math.abs(l.offsetLeft-L[0].offsetLeft-x)<Math.abs(L[b].offsetLeft-L[0].offsetLeft-x)?i:b,0);maj()},140)});
+$('p').onclick=()=>va(n-1);$('s').onclick=()=>va(n+1);
+d.addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();va(n+k)}});maj();
+// Dans l'aperçu Claude, les téléchargements passent par l'application
+if(window.claude&&window.claude.use)window.claude.use('downloads').then(z=>{if(z)document.querySelectorAll('a[download]').forEach(a=>a.addEventListener('click',async e=>{e.preventDefault();try{const r=await fetch(a.getAttribute('href'));await z.save({filename:a.getAttribute('href').split('/').pop(),data:await r.blob()})}catch(_){}}))}).catch(()=>{});
+}</script>
+</body>
+</html>
